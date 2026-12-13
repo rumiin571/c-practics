@@ -1,0 +1,11 @@
+C:\Users\cxc\OneDrive\Music\Desktop\student Result calculator\student Result calculator\bin\Debug\student Result calculator.exe.config
+C:\Users\cxc\OneDrive\Music\Desktop\student Result calculator\student Result calculator\bin\Debug\student Result calculator.exe
+C:\Users\cxc\OneDrive\Music\Desktop\student Result calculator\student Result calculator\bin\Debug\student Result calculator.pdb
+C:\Users\cxc\OneDrive\Music\Desktop\student Result calculator\student Result calculator\obj\Debug\student Result calculator.csproj.AssemblyReference.cache
+C:\Users\cxc\OneDrive\Music\Desktop\student Result calculator\student Result calculator\obj\Debug\student_Result_calculator.Form1.resources
+C:\Users\cxc\OneDrive\Music\Desktop\student Result calculator\student Result calculator\obj\Debug\student_Result_calculator.Properties.Resources.resources
+C:\Users\cxc\OneDrive\Music\Desktop\student Result calculator\student Result calculator\obj\Debug\student Result calculator.csproj.GenerateResource.cache
+C:\Users\cxc\OneDrive\Music\Desktop\student Result calculator\student Result calculator\obj\Debug\student Result calculator.csproj.CoreCompileInputs.cache
+C:\Users\cxc\OneDrive\Music\Desktop\student Result calculator\student Result calculator\obj\Debug\student Result calculator.exe
+C:\Users\cxc\OneDrive\Music\Desktop\student Result calculator\student Result calculator\obj\Debug\student Result calculator.pdb
+C:\Users\cxc\OneDrive\Music\Desktop\student Result calculator\student Result calculator\obj\Debug\student Result calculator.exe.config
